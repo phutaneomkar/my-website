@@ -3,7 +3,7 @@ import './Hero.css';
 import profile_img from '../../assets/banner.png';
 
 const stats = [
-  { value: '3+', label: 'Years of Experience' },
+  { value: '4+', label: 'Years of Experience' },
   { value: '10+', label: 'Projects Completed' },
   { value: '100%', label: 'Responsive & Modern UI' },
 ];

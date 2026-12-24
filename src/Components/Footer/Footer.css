@@ -1,29 +1,46 @@
+.footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 52px 0 28px;
+  overflow-x: clip;
+}
+
 .footer-menu ul {
-    margin: 0 0 27px;
-    padding: 0;
-    
-    list-style: none;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -ms-flex-wrap: wrap;
-    flex-wrap: wrap;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    align-items: center;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    justify-content: center;
-    gap: 35px;
+  margin: 0 0 26px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
 }
-.footer-menu a{
-    text-decoration: none;
-    color: #fff;
+
+.footer-menu a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.25s ease;
 }
-.copy-text p{
-    font-size: 16px;
+
+.footer-menu a:hover {
+  color: var(--theme-accent);
 }
-.footer{
-    background-color: #140c1c;
-    padding: 50px 0px 20px;
+
+.copy-text p {
+  font-size: 14px;
+  color: #7c7490;
+}
+
+@media screen and (max-width: 576px) {
+  .footer {
+    padding: 40px 0 24px;
+  }
+  .footer-menu ul {
+    gap: 14px 22px;
+  }
+  .footer-menu a {
+    font-size: 15px;
+  }
 }

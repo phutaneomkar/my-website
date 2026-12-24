@@ -7,6 +7,8 @@ import amivyaImg from "../../assets/amivya.jpg";
 import intentfarmImg from "../../assets/intentfarm.jpg";
 import kalakaaarImg from "../../assets/kalakaaar.jpg";
 import endurenergyImg from "../../assets/endurenergy.jpg";
+import stamosImg from "../../assets/stamos.jpg";
+import indiaglassImg from "../../assets/indiaglass.jpg";
 
 const projects = [
   {
@@ -35,6 +37,24 @@ const projects = [
     description:
       "Commercial and residential battery storage solutions platform with lead capture.",
     link: "https://endurenergy.com/",
+  },
+  {
+    image: stamosImg,
+    title: "Stamos & Stamos Firm",
+    category: "Wordpress",
+    tags: ["WordPress", "CPA Firm", "Lead Gen"],
+    description:
+      "Financial management and CPA advisory website built for client consultations.",
+    link: "https://stamosandstamosfirm.com/",
+  },
+  {
+    image: indiaglassImg,
+    title: "India Glass & Crockery",
+    category: "Wordpress",
+    tags: ["WordPress", "Hospitality", "Catalog"],
+    description:
+      "Hospitality glassware, crockery, and tableware brand showcase website.",
+    link: "https://indiaglassandcrockery.com/",
   },
   {
     image: intentfarmImg,

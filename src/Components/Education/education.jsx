@@ -35,13 +35,13 @@ const PostgresIcon = () => (
 const data = {
   experience: [
     {
-      time: "May 2024 - Present",
-      title: "Web Developer",
+      time: "May 2024 - April 2026",
+      title: "Senior Web Developer",
       institute: "GRX10 Pvt Ltd, Bengaluru",
     },
     {
       time: "Oct 2023 - Apr 2024",
-      title: "CMS Course",
+      title: "Associate Developer",
       institute: "Walnut Folks Pvt Ltd, Bengaluru",
     },
     {

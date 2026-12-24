@@ -11,6 +11,7 @@ import stamosImg from "../../assets/stamos.jpg";
 import indiaglassImg from "../../assets/indiaglass.jpg";
 import confluencrImg from "../../assets/confluencr.jpg";
 import atriaImg from "../../assets/atria.jpg";
+import jaipuriarImg from "../../assets/jaipuriar.jpg";
 
 const projects = [
   {
@@ -39,6 +40,15 @@ const projects = [
     description:
       "Premium rooftop solar experience engineered for residential and commercial performance.",
     link: "https://www.atriarenewable.com/",
+  },
+  {
+    image: jaipuriarImg,
+    title: "Jaipuriar School",
+    category: "Wordpress",
+    tags: ["WordPress", "Education", "CBSE Portal"],
+    description:
+      "Senior secondary CBSE school website with admissions, academics, and parent portals.",
+    link: "https://jaipuriarschool.org/",
   },
   {
     image: confluencrImg,

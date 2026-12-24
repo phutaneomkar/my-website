@@ -1,23 +1,94 @@
-*{
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
-body{
-  height: 100vh;
-  background: #050709;
-  color: #fff;
-  font-family: 'outfit';
-}
+
 :root {
-  --theme-primary: #0f0715;  /* Example primary color */
-  --tj-white: #fff;  /* Example primary color */
-  --tj-theme-primary: #8750f7; 
-  --theme-secondary: #8750f7; /* Example secondary color */
-  --theme-third:#2f1d53;
+  --bg-primary: #050709;
+  --bg-surface: #140c1c;
+  --bg-surface-hover: #1d1129;
+  --theme-primary: #0f0715;
+  --tj-white: #ffffff;
+  --tj-theme-primary: #8750f7;
+  --theme-secondary: #8750f7;
+  --theme-accent: #a78bfa;
+  --theme-third: #2f1d53;
+  --text-muted: #b8b2c8;
+  --border-subtle: rgba(135, 80, 247, 0.22);
 }
-p{
-  font-size: 20px;
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
-.nav-link:focus{
+
+body {
+  min-height: 100vh;
+  max-width: 100%;
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(135, 80, 247, 0.14) 0%, transparent 38%),
+    radial-gradient(circle at 85% 35%, rgba(135, 80, 247, 0.08) 0%, transparent 40%);
+  color: var(--tj-white);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: clip;
+  line-height: 1.6;
+}
+
+p {
+  font-size: 17px;
+  color: var(--text-muted);
+}
+
+.section-spacing {
+  padding: 85px 15px;
+  overflow-x: clip;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 2.85rem);
+  background: linear-gradient(to right, var(--tj-theme-primary) 0%, var(--tj-white) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 14px;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: 17px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.nav-link:focus {
   color: #fff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-third);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--tj-theme-primary);
+}
+
+@media screen and (max-width: 767px) {
+  .section-spacing {
+    padding: 56px 12px;
+  }
+  p,
+  .section-subtitle {
+    font-size: 15.5px;
+  }
 }

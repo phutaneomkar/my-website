@@ -9,6 +9,8 @@ import kalakaaarImg from "../../assets/kalakaaar.jpg";
 import endurenergyImg from "../../assets/endurenergy.jpg";
 import stamosImg from "../../assets/stamos.jpg";
 import indiaglassImg from "../../assets/indiaglass.jpg";
+import confluencrImg from "../../assets/confluencr.jpg";
+import atriaImg from "../../assets/atria.jpg";
 
 const projects = [
   {
@@ -28,6 +30,24 @@ const projects = [
     description:
       "AI-native CRM and conversational AI agents built for modern revenue operations.",
     link: "https://grx10.com/",
+  },
+  {
+    image: atriaImg,
+    title: "Atria Renewable",
+    category: "React",
+    tags: ["ReactJS", "Clean Energy", "Solar Tech"],
+    description:
+      "Premium rooftop solar experience engineered for residential and commercial performance.",
+    link: "https://www.atriarenewable.com/",
+  },
+  {
+    image: confluencrImg,
+    title: "Confluencr",
+    category: "Wordpress",
+    tags: ["WordPress", "Influencer Marketing", "Brand Campaigns"],
+    description:
+      "Influencer marketing agency platform connecting brands with creators across India.",
+    link: "https://confluencr.com/",
   },
   {
     image: endurenergyImg,
